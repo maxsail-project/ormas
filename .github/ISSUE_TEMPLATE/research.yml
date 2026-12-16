@@ -1,7 +1,20 @@
 name: Research or engineering increment
 description: Propose a bounded ORMAS question or change; submission does not authorize implementation.
-title: "[Research] "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form or the same section headings in Markdown when using a connector or API. Follow the Issue conventions in docs/playbook.md. After creation, rename to `[#ID] Short English title` using the assigned number; apply one primary thematic label and applicable transverse labels. Verify the saved metadata and links. Preparation status is not implementation authorization.
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options:
+        - Pending / proposed exploration
+        - Pending product decision
+        - Ready for implementation
+    validations:
+      required: true
   - type: textarea
     id: problem
     attributes:
@@ -13,22 +26,41 @@ body:
     id: objective
     attributes:
       label: Objective and proposed scope
+      description: Define the smallest coherent increment.
     validations:
       required: true
   - type: textarea
     id: exclusions
     attributes:
       label: Explicit non-goals and constraints
+    validations:
+      required: true
   - type: textarea
     id: baseline
     attributes:
-      label: Verified baseline and open decisions
-      description: Maintainers may complete this during analysis.
+      label: Current baseline
+      description: State the relevant verified baseline, or say Not yet verified.
+    validations:
+      required: true
+  - type: textarea
+    id: closed_decisions
+    attributes:
+      label: Closed decisions
+      description: Reference only applicable agreed decisions; do not imply further approval.
+  - type: textarea
+    id: open_decisions
+    attributes:
+      label: Open decisions
+      description: Record unresolved decisions and dependencies. Use Not yet assessed in early proposals only.
+    validations:
+      required: true
   - type: textarea
     id: acceptance
     attributes:
       label: Acceptance criteria and validation strategy
-      description: For experiments, include evidence level, metrics, and failure cases.
+      description: Use observable criteria. For experiments, include evidence level, metrics, ground truth, uncertainty and failure cases.
+    validations:
+      required: true
   - type: dropdown
     id: impact
     attributes:
@@ -38,18 +70,28 @@ body:
         - Medium
         - High
         - To be assessed
+    validations:
+      required: true
   - type: dropdown
     id: documentation
     attributes:
       label: Documentation impact
+      description: Classification does not authorize documentation changes.
       options:
         - Current protocol or contract update
         - Experiment record
         - Public documentation only
         - No impact
         - To be assessed
+    validations:
+      required: true
   - type: textarea
     id: delivery
     attributes:
       label: Branch, Git responsibilities, and source rights
-      description: Maintainers may complete this before implementation.
+      description: Maintainers may complete this before implementation. Follow AGENTS.md.
+  - type: textarea
+    id: references
+    attributes:
+      label: References / related Issues
+      description: Link decision registers, parent Epic if applicable, and dependencies.

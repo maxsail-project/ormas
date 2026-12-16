@@ -18,6 +18,10 @@ The project owner decides scope, research priorities, material decisions, implem
 
 Prefer bounded experiments over product features. Do not select a production architecture or implement computer vision before a relevant hypothesis and experiment are approved. Preserve original evidence and uncertainty. Never treat missing observations as confirmed boat identity, a clear start, or an infringement. Race officials retain sporting authority. Do not claim World Sailing recognition.
 
+## Issue conventions
+
+Before an authorized Issue creation or update, read the applicable [Issue form](.github/ISSUE_TEMPLATE/research.yml) or [Epic form](.github/ISSUE_TEMPLATE/epic.yml) and the [Issue conventions in the playbook](docs/playbook.md#issue-intake-and-tracking). Use the same Markdown headings for connector/API creation. Verify the assigned number, final title, labels, applicable links and saved content after mutation. Disclose unsupported metadata operations instead of claiming native relationships or inventing labels. This does not grant authorization for Issue or Git mutations.
+
 ## Review and records
 
 Use proportionate validation. An implementation agent must not be its sole reviewer or approver. When supported, give a separate reviewer the actual diff and evidence. Record the execution mechanism, model, and effort actually used, or state that they could not be verified. Report performed checks separately from reported or independently verified evidence. Keep durable decisions and results in the appropriate repository record or authorized Issue, not in private chat alone. Follow [the research methodology](docs/research/research-methodology.md) for experimental claims and media rights.

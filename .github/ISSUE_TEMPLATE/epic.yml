@@ -1,0 +1,103 @@
+name: Epic / milestone tracking
+description: Track a bounded ORMAS milestone through linked work packages; does not authorize implementation.
+labels: [Epic]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Follow docs/playbook.md. Use these headings for API-created Epics. After creation, rename to `[#ID] Short English title`, apply one primary thematic label and `Epic`, and verify title, labels and references. Reuse existing work. Link each child back to the Epic; native sub-issues are preferred when supported, otherwise use a checklist of Issue links. Do not duplicate implementation or imply authorization.
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options:
+        - Pending / proposed exploration
+        - Pending product decision
+        - Ready for implementation
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem, question, and available evidence
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective and proposed scope
+    validations:
+      required: true
+  - type: textarea
+    id: exclusions
+    attributes:
+      label: Explicit non-goals and constraints
+    validations:
+      required: true
+  - type: textarea
+    id: packages
+    attributes:
+      label: Linked work packages
+      description: List existing or proposed Issues; verify reciprocal links after creation.
+      placeholder: "- [ ] #N — Work package"
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Proposed dependency map
+      description: Distinguish prerequisites, coordination and optional later work.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria and validation strategy
+      description: Global criteria do not replace child acceptance criteria or authorize field trials.
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Current baseline
+    validations:
+      required: true
+  - type: textarea
+    id: closed_decisions
+    attributes:
+      label: Closed decisions
+  - type: textarea
+    id: open_decisions
+    attributes:
+      label: Open decisions
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - Low
+        - Medium
+        - High
+        - To be assessed
+    validations:
+      required: true
+  - type: dropdown
+    id: documentation
+    attributes:
+      label: Documentation impact
+      options:
+        - Current protocol or contract update
+        - Experiment record
+        - Public documentation only
+        - No impact
+        - To be assessed
+    validations:
+      required: true
+  - type: textarea
+    id: delivery
+    attributes:
+      label: Branch, Git responsibilities, and source rights
+  - type: textarea
+    id: references
+    attributes:
+      label: References / related Issues
