@@ -1,0 +1,55 @@
+name: Research or engineering increment
+description: Propose a bounded ORMAS question or change; submission does not authorize implementation.
+title: "[Research] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem, question, and available evidence
+      description: Link sources and distinguish observations from assumptions.
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective and proposed scope
+    validations:
+      required: true
+  - type: textarea
+    id: exclusions
+    attributes:
+      label: Explicit non-goals and constraints
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Verified baseline and open decisions
+      description: Maintainers may complete this during analysis.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria and validation strategy
+      description: For experiments, include evidence level, metrics, and failure cases.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - Low
+        - Medium
+        - High
+        - To be assessed
+  - type: dropdown
+    id: documentation
+    attributes:
+      label: Documentation impact
+      options:
+        - Current protocol or contract update
+        - Experiment record
+        - Public documentation only
+        - No impact
+        - To be assessed
+  - type: textarea
+    id: delivery
+    attributes:
+      label: Branch, Git responsibilities, and source rights
+      description: Maintainers may complete this before implementation.

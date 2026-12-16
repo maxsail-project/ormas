@@ -1,0 +1,11 @@
+# Research source guide and candidate questions
+
+**Status:** source synthesis, not a validated specification. The full Spanish [ORMAS concept dossier](../../bootstrap/ORMAS_dossier.md) and [GNSS alternatives analysis](../../bootstrap/ORMAS_alternativas_GNSS.md), both dated 16 December 2026, remain the primary source documents with their references and qualifications. They are already tracked in this repository. This guide does not independently verify their external claims or publication rights for any linked third party material.
+
+The concept dossier proposes passive identifiers on both bow sides, cameras at the ends of the starting line, visual recognition and evidence retrieval. It describes the operational difficulty of identifying obscured boats in crowded Snipe starts. It cites World Sailing's ARMS material, racing and class rules, accounts of camera use in Snipe events, marker technologies, computer vision work, commercial systems, and patent publications. Those citations are leads to check at experiment time, not ORMAS findings.
+
+Its optical geometry examples estimate ideal marker pixel width from distance, camera resolution, and field of view. They are analytical calculations only: effective lens resolution, perspective, heel, motion, haze, compression, and occlusion can reduce usable information. The dossier's 300–500 m reading range, 50–100 boat fleets, line lengths, marker dimensions, and cost targets are preliminary scenarios. No field recognition rate, false identification rate, or per boat cost has been established.
+
+Candidate experiments should compare NaviLens, AprilTag, ArUco, custom low density patterns, and OCR of existing bow numbers without assuming one wins. Other questions include camera and lens selection, angle and occlusion, identity tracking, synchronization, real committee workflow, comparison with conventional identification, and total cost. The [methodology](research-methodology.md) governs how claims advance from calculation to real regatta evidence.
+
+Do not treat the dossier's illustrative scenario of avoided general recalls as an observed outcome. Do not assume a proposed marker complies with class or event rules. Confirm rule editions, organizer permissions, media rights, technology licenses, and source assertions before operational trials or public use.
